@@ -28,6 +28,17 @@ Das Projekt soll innerhalb von 10 bis 14 Stunden als vollständige, veröffentli
 - responsive Bedienung auf Smartphone, Tablet und Desktop
 - Unterstützung von `prefers-reduced-motion`
 
+
+## Tests & CI
+
+```bash
+npm test        # Vitest: Helfer und API-Mapping (fetch gemockt)
+npm run lint
+npm run build
+```
+
+Jeder Push auf `main` läuft über GitHub Actions (`.github/workflows/ci.yml`): Lint → Tests → Build.
+
 ## Geplanter Technologie-Stack
 
 - React
