@@ -1,33 +1,19 @@
-# DexScope - Pokédex Field Terminal
+# DexScope
 
-Ein kompakter, moderner Pokédex als React-Portfolio-Projekt. DexScope verbindet die Daten der PokéAPI mit einer responsiven Forschungs-Terminal-Oberfläche, Suche, Filtern, Detailansichten und lokal gespeicherten Favoriten.
+Pokédex mit Suche auf Deutsch und Englisch. Demo: https://dexscope.pages.dev
 
-## Projektziel
+- Suche nach deutschem Namen, englischem Namen oder Nummer
+- Filter nach Typ, 24 Pokémon pro Seite, Zustand steht in der Adresse
+- Detailseite mit Werten, Fähigkeiten, Größe und Gewicht
+- Favoriten bleiben im Browser gespeichert
+- Lade-, Fehler- und Leerzustände, nutzbar am Handy und mit reduzierter Bewegung
 
-Das Projekt soll innerhalb von 10 bis 14 Stunden als vollständige, veröffentlichbare Webanwendung entstehen. Es zeigt Recruitern insbesondere:
+React, TypeScript, TanStack Query, Vite. Die Daten kommen live von der [PokéAPI](https://pokeapi.co), die deutschen Namen liegen in `src/data/deutsche-namen.json`.
 
-- React und TypeScript
-- strukturierte API-Integration
-- Routing und URL-State
-- asynchrones Datenmanagement und Caching
-- Responsive Design
-- Accessibility
-- sinnvolle Animationen
-- automatisierte Tests
-- saubere Projektdokumentation
-
-## Kernfunktionen
-
-- Pokémon-Liste mit Bild, Nummer, Name und Typen
-- Suche nach Name oder Pokédex-Nummer
-- Filter nach Pokémon-Typ
-- Pagination mit 24 Pokémon pro Seite
-- Detailseite mit Statuswerten, Fähigkeiten, Größe und Gewicht
-- Favoriten mit Speicherung im Browser
-- Skeleton-, Fehler- und Leerzustände
-- responsive Bedienung auf Smartphone, Tablet und Desktop
-- Unterstützung von `prefers-reduced-motion`
-
+```bash
+npm install
+npm run dev
+```
 
 ## Tests & CI
 
@@ -150,3 +136,5 @@ GET /type
 ## Status
 
 Das React-MVP ist umgesetzt und lokal lauffähig. Enthalten sind Pokémon-Liste, Suche, Typfilter, Pagination, Detailansichten, deutsche Beschreibungen, Statuswerte, Favoriten, responsive Breakpoints sowie Lade-, Fehler- und Leerzustände. Der Produktions-Build wurde erfolgreich geprüft.
+
+Fanprojekt ohne Verbindung zu Nintendo oder The Pokémon Company.
