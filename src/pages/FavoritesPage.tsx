@@ -14,12 +14,11 @@ export function FavoritesPage() {
   return (
     <section className="favorites-page">
       <div className="page-intro">
-        <span className="eyebrow"><i/> LOCAL COLLECTION</span>
-        <h1>Deine Feldsammlung.</h1>
-        <p>Alle markierten Pokémon bleiben lokal auf diesem Gerät gespeichert.</p>
+        <h1>Deine Favoriten</h1>
+        <p>Sie bleiben nur in diesem Browser gespeichert.</p>
       </div>
       {favorites.length === 0 ? (
-        <div className="state-panel"><HeartIcon size={34}/><strong>Noch keine Favoriten</strong><p>Markiere Pokémon in der Datenbank mit dem Herzsymbol.</p><Link to="/">Pokémon entdecken</Link></div>
+        <div className="state-panel"><HeartIcon size={34}/><strong>Noch keine Favoriten</strong><p>Markiere Pokémon in der Liste mit dem Herz.</p><Link to="/">Pokémon entdecken</Link></div>
       ) : (
         <div className="pokemon-grid">{pokemon.map((item) => <PokemonCard key={item.id} pokemon={item} favorite onToggleFavorite={toggleFavorite}/>)}{loading ? <PokemonCardSkeleton/> : null}</div>
       )}

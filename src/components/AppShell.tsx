@@ -7,7 +7,7 @@ export function AppShell() {
       <header className="site-header">
         <NavLink className="brand" to="/" aria-label="DexScope Startseite">
           <span className="brand-mark"><PokeballIcon /></span>
-          <span><strong>DEX</strong>SCOPE<small>FIELD RESEARCH SYSTEM</small></span>
+          <span>DexScope</span>
         </NavLink>
         <nav aria-label="Hauptnavigation">
           <NavLink to="/" end>Pokédex</NavLink>
@@ -15,7 +15,10 @@ export function AppShell() {
         </nav>
       </header>
       <main><Outlet /></main>
-      <footer><span>DEXSCOPE // POKÉAPI TERMINAL</span><span>Daten von PokéAPI</span></footer>
+      <footer>
+        <span>Fanprojekt mit Daten der <a href="https://pokeapi.co">PokéAPI</a>, ohne Verbindung zu Nintendo oder The Pokémon Company</span>
+        <span><a href="https://ezzariba.com/impressum">Impressum</a><a href="https://ezzariba.com/datenschutz">Datenschutz</a></span>
+      </footer>
     </div>
   )
 }

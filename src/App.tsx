@@ -11,7 +11,7 @@ const router = createBrowserRouter([
       { path: '/', element: <PokedexPage /> },
       { path: '/pokemon/:id', element: <PokemonDetailPage /> },
       { path: '/favorites', element: <FavoritesPage /> },
-      { path: '*', element: <div className="state-panel detail-error"><strong>404 // Unbekannter Sektor</strong><p>Diese Seite existiert nicht.</p><a href="/">Zurück zum Pokédex</a></div> },
+      { path: '*', element: <div className="state-panel detail-error"><strong>Seite nicht gefunden</strong><p>Diese Seite existiert nicht.</p><a href="/">Zurück zum Pokédex</a></div> },
     ],
   },
 ])
